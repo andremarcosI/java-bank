@@ -1,7 +1,7 @@
 package br.com.dio.repository;
 
 import br.com.dio.exception.AccountWithInvestmentException;
-import br.com.dio.exception.InvestmenttNotFoundException;
+import br.com.dio.exception.InvestmentsNotFoundException;
 import br.com.dio.exception.WalletNotFoundException;
 import br.com.dio.model.AccountWallet;
 import br.com.dio.model.Investment;
@@ -68,7 +68,7 @@ public class InvestmentRepository {
                 .filter(a -> a.id() == id)
                 .findFirst()
                 .orElseThrow(
-                        () -> new InvestmenttNotFoundException("O investimento " + id + " não foi encontrado")
+                        () -> new InvestmentsNotFoundException("O investimento " + id + " não foi encontrado")
                 );
     }
 
